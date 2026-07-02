@@ -1,0 +1,9 @@
+.alert-success {
+  background-color: #198754;
+  color: white;
+  padding: 12px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  text-align: center;
+  font-weight: bold;
+}

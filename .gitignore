@@ -1,0 +1,17 @@
+# ASP.NET Core
+bin/
+obj/
+.vs/
+
+# Angular
+node_modules/
+dist/
+
+# Visual Studio Code
+.vscode/
+
+# Logs
+*.log
+
+# Environment files
+.env
